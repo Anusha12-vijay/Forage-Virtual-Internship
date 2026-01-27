@@ -1,78 +1,133 @@
 Master Card Virtual Internship
-Task 1: Design a phishing email simulation
-Task Overview
-What you'll learn
-What threat phishing presents to an organization 
-What different types of phishing emails look like
-How Mastercard prevents and mitigates phishing threats
-What you'll do
-Examine an obvious fake email and make it more believable 
-You are an analyst in our Security Awareness Team.
 
-Our Chief Security Officer (CSO) relies on our team to help our staff learn how to identify and report security threats to Mastercard.
+# Mastercard Virtual Internship – Cybersecurity (Forage)
 
-One of the most common threats organizations face today is phishing. So, what is phishing?
+## Task 1: Design a Phishing Email Simulation
 
-Phishing is the act of pretending to be someone/something to get information, in most cases, this is usually a password.
-Attackers may send links or attachments designed to infect the recipient's system with malicious software or lure them into providing financial information, system credentials or other sensitive data.
-Successful phishing attempts can cost companies like Mastercard millions of dollars and put our employees at risk. So it’s very important that we keep the business and our staff safe from harm.
+### Task Overview
+In this task, I worked as an analyst in Mastercard’s **Security Awareness Team**, supporting the Chief Security Officer (CSO) in helping employees identify and report security threats.
 
-At Mastercard, one of the ways we mitigate phishing threats is by educating our people about the risks and how to identify them. An effective way to build awareness is through phishing simulation campaigns:
+One of the most common and impactful cyber threats organizations face today is **phishing**. This task focused on understanding phishing risks and designing a realistic phishing simulation to improve employee awareness.
 
-We test our staff every month by sending a fake phishing email that is made to look like something a bad actor would send.
-We use the results of the simulated test to help us design and implement future training.
+---
 
-My Attempt at making a phishing email:
-From: mastercardsIT@mastrcard.com
-To: employee@email.com 
-Subject: Action Required: Annual Appraisal Confirmation
+### Key Objectives
+- Understand the threat phishing poses to large organizations  
+- Identify different types of phishing emails and social engineering techniques  
+- Learn how Mastercard prevents and mitigates phishing threats  
+- Design a phishing simulation email that closely resembles a real-world attack  
 
-Body: 
+---
 
-Hello (insert name)  ,
+### Key Learnings
+- Phishing attacks often impersonate trusted internal teams such as HR or IT  
+- Urgency and authority are commonly used to manipulate recipients  
+- Small details like grammar, tone, and formatting greatly affect credibility  
+- Realistic simulations are essential for effective security awareness training  
+
+---
+
+### Understanding Phishing
+Phishing is the act of impersonating a trusted person or organization to deceive individuals into revealing sensitive information such as passwords, financial data, or system credentials.
+
+Attackers commonly send malicious links or attachments that:
+- Infect systems with malware  
+- Steal login credentials  
+- Collect confidential or financial information  
+
+Successful phishing attacks can result in significant financial losses and place both employees and organizational systems at risk.
+
+---
+
+### Mastercard’s Phishing Mitigation Strategy
+Mastercard mitigates phishing threats through continuous **employee education** and **phishing simulation campaigns**:
+- Employees receive simulated phishing emails on a regular basis  
+- Emails are designed to mimic real attacker behavior  
+- Simulation results are analyzed to identify high-risk areas  
+- Training programs are refined based on data-driven insights  
+
+---
+
+### Phishing Email Simulation (Sample)
+
+**From:** mastercardsIT@mastrcard.com  
+**To:** employee@email.com  
+**Subject:** Action Required: Annual Appraisal Confirmation  
+
+Hello [Employee Name],
 
 As part of the ongoing annual performance review cycle, your manager has recommended you for an increment.
 
 To proceed with the appraisal approval process, you are required to verify your details within 24 hours and acknowledge the update.
 
-Click here to verify your details: [https://en.appraiselform.org/wiki/Phishing](https://en.wikipedia.org/wiki/Phishing)
- 
-Regards,Mastercard HR
+Click here to verify your details:
+https://en.appraiselform.org/wiki/Phishing
 
-Tips they told to improvise:
-1. Add a buffer text like contact for support or queries to make it look legitimate.
-2. Have good grammar
-3. Make the link appear like a plain text (mask the link n plain text) to avoid showcasing a fake phishing link.
-4. Make sure the spelling of mastercard is good or any other company's to make it look real.
-5. Add confidential disclaimer at the end of mail to make it seem legitimate.
+Regards,
+Mastercard HR
 
-This was the end of Task 1.
 
-Task 2: Interpret phishing simulation results
+---
 
-Task Overview
-What you'll learn
-How to identify which areas of the business need more awareness about phishing
-How to design and implement the appropriate training for those teams to lower our risk of an attack
-What you'll do
-Create a short presentation to help teams improve security awareness 
+### Feedback and Improvements
+To improve the realism of the phishing simulation, the following enhancements were identified:
+- Include support or contact information to add legitimacy  
+- Use correct grammar and professional language  
+- Mask links as plain text to hide suspicious URLs  
+- Ensure accurate spelling and branding  
+- Add a confidentiality disclaimer to mimic corporate emails
+   
+<img width="960" height="600" alt="Screenshot 2026-01-21 075904" src="https://github.com/user-attachments/assets/55a73415-9ea6-4c2c-9199-c93a6daf1c1b" />
+---
 
-The phishing simulation designed in the first task was run last week. So, what’s next?
+## Task 2: Interpret Phishing Simulation Results
 
-We’ve used some tools to analyze the results and we can see the failure rate of each department - it is clear that some teams appear more likely to fall for a phishing email than others.
+### Task Overview
+This task involved analyzing the results of the phishing simulation conducted using the email designed in Task 1.
 
-Now that we have these results, we need to:
+---
 
-identify which areas of the business need more awareness about phishing, and
-design and implement the appropriate training for those teams to lower our risk of an attack.
-The percentages shown are based off the total number of staff members who received the email. 
+### Key Objectives
+- Identify departments more vulnerable to phishing attacks  
+- Interpret phishing metrics and employee behavior  
+- Design targeted awareness training to reduce organizational risk
+- Make a ppt to explain 
 
-For example if 100 people received the email and 50 people opened it - the email open rate would be 50%.
+---
 
-Email open rate = the percentage of people that opened it
-Email click-through rate = the percentage of people that clicked on the link
-Phishing success rate = the percentage of people that clicked the link and inputted some personal information
+### Key Learnings
+- Phishing susceptibility varies across departments  
+- Metrics help prioritize security awareness efforts  
+- Role-based training is more effective than generic training  
 
-Based on the resorces which was given. I found out that HR and Marketing team had the most Phishing Success rate.
+---
+
+### Phishing Metrics Explained
+- **Email Open Rate:** Percentage of recipients who opened the email  
+- **Email Click-Through Rate:** Percentage of recipients who clicked the embedded link  
+- **Phishing Success Rate:** Percentage of recipients who clicked the link and entered personal information  
+
+Example:  
+If 100 employees received the email and 50 opened it, the email open rate would be 50%.
+
+---
+
+### Key Findings
+- HR and Marketing teams recorded the **highest phishing success rates**  
+- These departments showed a higher likelihood of clicking links and submitting sensitive information  
+
+[Mastercard_PPT.pptx](https://github.com/user-attachments/files/24873892/Mastercard_PPT.pptx)
+---
+
+### Conclusion
+The simulation results highlighted the need for **targeted phishing awareness training**, particularly for HR and Marketing teams. Regular simulations combined with focused education can significantly reduce the risk of successful phishing attacks and strengthen organizational security.
+
+Certificate:
+[mastercard_virtual.pdf](https://github.com/user-attachments/files/24874040/mastercard_virtual.pdf)
+
+
+
+
+
 
 
